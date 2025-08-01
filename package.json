@@ -1,0 +1,20 @@
+{
+  "name": "fashioncraft-platform",
+  "version": "1.0.0",
+  "description": "FashionCraft - From Imagination to Fabrication",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-deps": "cd backend && npm install && cd ../frontend && npm install",
+    "start": "cd backend && npm start"
+  },
+  "keywords": ["fashion", "design", "marketplace", "community"],
+  "author": "FashionCraft Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
